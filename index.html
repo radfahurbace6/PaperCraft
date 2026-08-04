@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PaperCraft — 学术创作工作台</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="theme.css" />
+    <link rel="stylesheet" href="exports.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="#">Paper<span>Craft</span></a>
+        <nav aria-label="主导航">
+          <button class="nav-item is-active" data-view="workspace"><span>⌂</span> 工作台</button>
+          <button class="nav-item" data-view="tasks"><span>▱</span> 任务库</button>
+          <button class="nav-item" data-view="templates"><span>▤</span> 模板</button>
+        </nav>
+        <button class="nav-item settings"><span>⚙</span> 设置</button>
+      </aside>
+
+      <section class="workspace">
+        <header class="topbar">
+          <button class="menu-button" aria-label="展开导航">☰</button>
+          <strong id="view-title">工作台</strong>
+          <div class="save-state"><i></i><span id="save-label">草稿已保存</span><button class="icon-button" aria-label="文档设置">⚙</button><span>文档设置</span></div>
+        </header>
+
+        <div class="content-grid">
+          <article class="editor" id="workspace-view">
+            <div class="doc-heading">
+              <p>研究草稿 · 可审查的生成流程</p>
+              <h1 contenteditable="true" spellcheck="false">城市公共空间与幸福感</h1>
+              <label class="file-import" for="source-file"><span>＋</span> 导入草稿（Markdown / TXT / DOCX / PPTX）<input id="source-file" type="file" accept=".md,.txt,.docx,.pptx" /></label>
+            </div>
+            <div class="outline" id="outline">
+              <section class="outline-item"><button class="drag" aria-label="移动章节">⠿</button><div><h2>一、引言</h2><p contenteditable="true">城市公共空间作为城市生活的重要载体，与居民的幸福感密切相关。本研究旨在探索公共空间特征及其影响机制。</p></div></section>
+              <section class="outline-item"><button class="drag" aria-label="移动章节">⠿</button><div><h2>二、文献综述</h2><p contenteditable="true">已有研究从空间品质、使用行为、社会互动等视角探讨了公共空间与幸福感的关系，但在作用机制方面仍有不足。</p></div></section>
+              <section class="outline-item"><button class="drag" aria-label="移动章节">⠿</button><div><h2>三、理论基础与研究假设</h2><p contenteditable="true">基于环境心理学与场所理论，构建公共空间影响幸福感的理论框架，提出研究假设并明确变量关系。</p></div></section>
+              <section class="outline-item"><button class="drag" aria-label="移动章节">⠿</button><div><h2>四、研究设计与方法</h2><p contenteditable="true">采用问卷调查与实地观察相结合的方法，选取典型城市的多个公共空间作为研究对象，进行数据收集与实证分析。</p></div></section>
+              <section class="outline-item"><button class="drag" aria-label="移动章节">⠿</button><div><h2>五、实证分析</h2><p contenteditable="true">通过描述性统计、相关分析与回归模型，检验公共空间特征对幸福感的影响及中介效应。</p></div></section>
+              <section class="outline-item"><button class="drag" aria-label="移动章节">⠿</button><div><h2>六、讨论</h2><p contenteditable="true">解释研究发现的理论与实践意义，与既有研究进行对比，并分析研究的局限性。</p></div></section>
+              <section class="outline-item"><button class="drag" aria-label="移动章节">⠿</button><div><h2>七、结论与建议</h2><p contenteditable="true">总结研究结论，提出提升城市公共空间品质以促进幸福感的政策建议。</p></div></section>
+            </div>
+          </article>
+
+          <aside class="inspector">
+            <div class="panel-section">
+              <h2>生成配置</h2>
+              <label>输出类型</label>
+              <div class="output-switch" role="radiogroup">
+                <button class="output-card selected" data-output="论文排版" role="radio" aria-checked="true"><b>▤</b><span>论文排版<small>学术论文格式</small></span></button>
+                <button class="output-card" data-output="演示文稿" role="radio" aria-checked="false"><b>▱</b><span>演示文稿<small>幻灯片格式</small></span></button>
+              </div>
+              <label for="style">样式选择</label>
+              <select id="style"><option>学术期刊 · 经典（中文）</option><option>学位论文 · 规范</option><option>研究报告 · 简洁</option></select>
+              <label for="layout">版式偏好</label>
+              <select id="layout"><option>单栏排版</option><option>双栏排版</option><option>演讲叙事</option></select>
+              <label for="citation">引用格式</label>
+              <select id="citation"><option>GB/T 7714—2015（顺序编码制）</option><option>APA 第 7 版</option><option>Chicago</option></select>
+              <div class="checks"><label><input type="checkbox" checked /> 生成参考文献占位</label><label><input type="checkbox" /> 生成图表占位</label><label><input type="checkbox" /> 生成图片素材占位</label><label><input type="checkbox" checked /> 附带演讲者备注</label></div>
+              <button id="generate" class="primary-button">生成可审查方案</button>
+              <div class="direct-export" aria-label="无需 AI 的直接导出">
+                <button id="export-docx-direct" class="secondary" type="button">直接导出 DOCX</button>
+                <button id="export-pptx-direct" class="secondary" type="button">直接导出 PPTX</button>
+              </div>
+            </div>
+            <div class="panel-section activity">
+              <h3>活动记录</h3>
+              <ol id="activity-list"><li class="done"><span>草稿已保存</span><time>刚刚</time></li><li><span>更新大纲：城市公共空间与幸福感</span><time>2 分钟前</time></li><li><span>修改：研究方法部分</span><time>18 分钟前</time></li><li><span>创建文档</span><time>1 小时前</time></li></ol>
+              <button class="link-button" id="export">导出当前草稿 <span>→</span></button>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+    <dialog id="plan-dialog"><div class="dialog-inner"><button class="close" aria-label="关闭">×</button><p class="dialog-kicker">可审查方案</p><h2 id="plan-title">论文排版计划</h2><div id="plan-content"></div><div class="dialog-actions"><button class="secondary" id="download">下载 Markdown</button><button class="secondary" id="export-docx">导出 DOCX</button><button class="secondary" id="export-pptx">导出 PPTX</button><button class="primary-button close-confirm">返回编辑</button></div></div></dialog>
+    <script src="app.js"></script>
+  </body>
+</html>

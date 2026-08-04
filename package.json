@@ -1,0 +1,21 @@
+{
+  "name": "papercraft",
+  "version": "0.1.0",
+  "private": true,
+  "description": "本地运行、用户自带 API 的中文学术创作工作台",
+  "license": "MIT",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test:syntax": "node --check server.js && node --check app.js && node --check test_smoke.mjs",
+    "test:smoke": "node test_smoke.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "jszip": "^3.10.1",
+    "mammoth": "^1.8.0",
+    "pptxgenjs": "^3.12.0"
+  }
+}

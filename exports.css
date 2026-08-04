@@ -1,0 +1,18 @@
+.direct-export {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9px;
+  margin-top: 10px;
+}
+
+.direct-export .secondary {
+  padding: 10px 7px;
+  border-color: #d8cabe;
+  color: #8d452f;
+  font-size: 13px;
+}
+
+.direct-export .secondary:hover {
+  border-color: var(--coral);
+  background: #fff7f1;
+}
