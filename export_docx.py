@@ -129,12 +129,13 @@ for index, item in enumerate(sections):
     paragraph.paragraph_format.first_line_indent = Cm(0.74)
     paragraph.paragraph_format.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
 
-document.add_paragraph('参考文献', style='Heading 1')
-reference_note = document.add_paragraph()
-run = reference_note.add_run('[1] 待补充。请按所选引用规范完成校对。')
-set_east_asia(run, '宋体')
-reference_note.paragraph_format.left_indent = Cm(0.74)
-reference_note.paragraph_format.first_line_indent = Cm(-0.74)
+if options.get('includeReferences', True):
+    document.add_paragraph('参考文献', style='Heading 1')
+    reference_note = document.add_paragraph()
+    run = reference_note.add_run('[1] 待补充。请按所选引用规范完成校对。')
+    set_east_asia(run, '宋体')
+    reference_note.paragraph_format.left_indent = Cm(0.74)
+    reference_note.paragraph_format.first_line_indent = Cm(-0.74)
 
 meta = document.add_paragraph(style='PaperCraftMeta')
 meta.add_run(f"导出规范：{options.get('style', '中文学术草稿')}；引用格式：{options.get('citation', 'GB/T 7714—2015')}。")

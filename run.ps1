@@ -27,8 +27,13 @@ if ([string]::IsNullOrWhiteSpace($python)) {
 }
 $env:PAPERCRAFT_PYTHON = $python
 
-if (-not (Test-Path -LiteralPath '.\node_modules\pptxgenjs')) {
+if (-not (Test-Path -LiteralPath '.\node_modules\jszip') -or -not (Test-Path -LiteralPath '.\node_modules\mammoth')) {
   throw '项目依赖尚未安装。请先运行 npm install。'
+}
+
+& $python -c 'import docx, pptx' 2>$null
+if ($LASTEXITCODE -ne 0) {
+  throw 'Python 文档依赖尚未安装。请运行 python -m pip install -r requirements.txt。'
 }
 
 Write-Host 'PaperCraft 将运行在 http://localhost:4173'

@@ -75,7 +75,7 @@ npm run test:syntax
 npm run test:smoke
 ```
 
-`test:smoke` 不调用任何 AI API；它会验证本地 PPTX 导出、再导入与导出目录访问保护。运行前请关闭已启动的 PaperCraft 服务。建议使用 LibreOffice 打开导出的 `.docx` 与 `.pptx` 做视觉检查。
+`test:smoke` 不调用任何 AI API；它会验证 DOCX/PPTX 导出、PPTX 再导入、演讲者备注、导出选项、异常压缩包与访问保护。运行前请关闭已启动的 PaperCraft 服务。建议使用 LibreOffice 打开导出的 `.docx` 与 `.pptx` 做视觉检查。
 
 ## 许可证
 
