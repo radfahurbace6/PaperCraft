@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "templates": [
+    {
+      "id": "journal-classic",
+      "label": "学术期刊 · 经典（中文）",
+      "description": "宋体正文、黑体标题、紧凑的中文期刊草稿版式。",
+      "docx": { "bodyFont": "宋体", "headingFont": "黑体", "bodySize": 11, "h1Size": 16, "h2Size": 14, "lineSpacing": 1.5, "marginTop": 2.54, "marginBottom": 2.54, "marginLeft": 2.6, "marginRight": 2.6, "accent": "A94F36" },
+      "pptx": { "headingFont": "Microsoft YaHei", "bodyFont": "Microsoft YaHei", "paper": "FFF9EA", "ink": "19120D", "body": "3F4B61", "accent": "C2410C", "muted": "64748B", "placeholder": "F6E7D0" }
+    },
+    {
+      "id": "thesis-standard",
+      "label": "学位论文 · 规范",
+      "description": "更宽装订边、清晰标题层级，适合学位论文初稿。",
+      "docx": { "bodyFont": "宋体", "headingFont": "黑体", "bodySize": 12, "h1Size": 18, "h2Size": 15, "lineSpacing": 1.75, "marginTop": 2.8, "marginBottom": 2.6, "marginLeft": 3.2, "marginRight": 2.6, "accent": "7C2D12" },
+      "pptx": { "headingFont": "Microsoft YaHei", "bodyFont": "Microsoft YaHei", "paper": "FAF7F2", "ink": "2B211D", "body": "554740", "accent": "9A3412", "muted": "7C6F66", "placeholder": "F2E3D5" }
+    },
+    {
+      "id": "report-clean",
+      "label": "研究报告 · 简洁",
+      "description": "留白更充足、强调色更克制，适合研究报告和汇报稿。",
+      "docx": { "bodyFont": "等线", "headingFont": "微软雅黑", "bodySize": 11, "h1Size": 18, "h2Size": 14, "lineSpacing": 1.35, "marginTop": 2.2, "marginBottom": 2.2, "marginLeft": 2.4, "marginRight": 2.4, "accent": "B45309" },
+      "pptx": { "headingFont": "Microsoft YaHei", "bodyFont": "Microsoft YaHei", "paper": "FFFCF7", "ink": "292524", "body": "57534E", "accent": "D97706", "muted": "78716C", "placeholder": "FEF3C7" }
+    }
+  ]
+}
